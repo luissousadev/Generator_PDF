@@ -1,0 +1,167 @@
+{
+  "listaDadosPessoais": {
+    "nb": "0000000001",
+    "cpf": "00000000000",
+    "ddb": "2020-01-01",
+    "nome": "PESSOA FICTICIA DE EXEMPLO",
+    "dt_nascimento": "1960-01-01",
+    "idade": 60,
+    "sexo": "MASCULINO",
+    "uf": "SP",
+    "cidade": "CIDADE FICTICIA",
+    "endereco": "RUA FICTICIA, 100",
+    "bairro": "BAIRRO FICTICIO",
+    "cep": "00000000"
+  },
+  "listaDadosBeneficio": {
+    "beneficio": "0000000001",
+    "especie": "00 - BENEFICIO FICTICIO - DADOS DE DEMONSTRACAO",
+    "situacao": "ATIVO",
+    "pensao": "NÃO",
+    "representanteLegal": "NÃO",
+    "elegivel": "SIM",
+    "bloqueioEmprestimo": "NÃO",
+    "valorMargemDisponivelRCC": 100.5,
+    "valorMargemDisponivel": 300.5,
+    "valorMargemDisponivelRMC": 100,
+    "basedeCalculo": 2000.5
+  },
+  "listaDadosBancario": {
+    "nomeBanco": "BANCO FICTICIO",
+    "codigoBanco": 0,
+    "agencia": 1,
+    "cc": "0000000001",
+    "tipoMeioPagamento": "CONTA CORRENTE"
+  },
+  "listaRMC": [
+    {
+      "situacao": "Ativo",
+      "nomeBanco": "BANCO FICTICIO",
+      "valor": 100.5,
+      "codigoBanco": "000",
+      "dataInclusao": "01/01/2020",
+      "numeroEmprestimo": "90000001",
+      "limite": 1000,
+      "tipo emprestimo": 76
+    }
+  ],
+  "listaEmprestimos": [
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000001",
+      "valorEmprestado": 1100,
+      "valorParcela": 51,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000002",
+      "valorEmprestado": 1200.0,
+      "valorParcela": 52.0,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000003",
+      "valorEmprestado": 1300.0,
+      "valorParcela": 53.0,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000004",
+      "valorEmprestado": 1400.0,
+      "valorParcela": 54.0,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000005",
+      "valorEmprestado": 1500.0,
+      "valorParcela": 55.0,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000006",
+      "valorEmprestado": 1600.0,
+      "valorParcela": 56.0,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000007",
+      "valorEmprestado": 1700.0,
+      "valorParcela": 57,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000008",
+      "valorEmprestado": 1800.0,
+      "valorParcela": 58.0,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    },
+    {
+      "nomeBanco": "BANCO FICTICIO",
+      "codigoBanco": "000",
+      "dataAverbacao": "01/01/2020",
+      "numeroContrato": "8000000009",
+      "valorEmprestado": 1900.0,
+      "valorParcela": 59.0,
+      "qtdParcelas": 24,
+      "situacao": "Ativo",
+      "competenciaInicio": "02/2020",
+      "competenciaFim": "01/2022",
+      "tipo_emprestimo": 98
+    }
+  ]
+}
