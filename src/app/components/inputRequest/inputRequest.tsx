@@ -7,7 +7,7 @@ export default function InputRequestComponent({
 }) {
   return (
     <>
-      <input placeholder="Insira sua URL" onChange={(e) => onChange(e.target.value)} value={url}></input>
+      <input placeholder="Insira sua URL ou demo" onChange={(e) => onChange(e.target.value)} value={url}></input>
     </>
   );
 }

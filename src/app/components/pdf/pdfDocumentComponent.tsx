@@ -194,7 +194,7 @@ const datasTeste = {
 };
 
 const MyDocument = ({ datas }: { datas: any }) => {
-  console.log(datas);
+
   return (
     <Document pageMode="fullScreen">
       <Page size="A3" style={styles.page}>

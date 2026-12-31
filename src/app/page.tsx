@@ -13,10 +13,8 @@ export default function Home() {
   const handleRequest = async (url: string): Promise<any> => {
     try {
       // http://localhost:3000/api/hello
-      const res = await axios.get(`/api/hello?url=${url}`);
+      const res = await axios.get("/api/hello", { params: { url } });
       setDatas(res.data);
-      console.log(res.data);
-      console.log(datas);
     } catch (error) {
       console.error("Ocorreu um erro ao fazer a requisição:", error);
     }

@@ -1,34 +1,28 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Generator PDF
 
-## Getting Started
+Gerador de PDF em Next.js.
 
-First, run the development server:
+## Desenvolvimento
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-```
+    npm install
+    npm run dev
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra http://localhost:3000 e informe **demo** para visualizar um documento com
+dados fictícios.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Dados de demonstração
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Os arquivos src/app/0000000001.json e src/pages/api/data.json, assim como o
+objeto datasTeste em src/app/components/pdf/pdfDocumentComponent.tsx, contêm
+apenas dados fictícios. Não versione dados pessoais reais.
 
-## Learn More
+## Proxy de dados
 
-To learn more about Next.js, take a look at the following resources:
+A rota GET /api/hello?url=... aceita somente URLs HTTPS de hosts autorizados.
+Por padrão, nenhuma origem externa está autorizada; somente a entrada demo funciona.
+Para permitir uma origem confiável, adicione o hostname exato a ALLOWED_HOSTS em
+src/pages/api/hello.ts ou defina PROXY_ALLOWED_HOSTS (hosts separados por vírgula),
+conforme .env.example.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+A rota bloqueia endereços internos e redirecionamentos, aceita apenas respostas
+JSON e limita a resposta a 1 MiB. O DNS e a requisição têm limite de 5 segundos cada.
